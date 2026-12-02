@@ -1,0 +1,6 @@
+{
+  "name": "Farmora",
+  "description": "Direct farmer-to-customer agricultural marketplace across Indian districts. From Farmers. Direct to You.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
